@@ -1,0 +1,41 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        //https://businesscentral.dynamics.com/de2a36e9-10b6-4c2b-a089-d0e7265e3f06/production
+        // {
+        //     //https://businesscentral.dynamics.com/de2a36e9-10b6-4c2b-a089-d0e7265e3f06/Sandbox_Pro060625
+        //     "name": "Sandbox_Pro060625",
+        //     "request": "launch",
+        //     "type": "al",
+        //     "tenant": "de2a36e9-10b6-4c2b-a089-d0e7265e3f06",
+        //     "environmentType": "Sandbox",
+        //     "environmentName": "Sandbox_Pro060625",
+        //     "startupObjectId": 80000,
+        //     "startupObjectType": "Page",
+        //     // "startupCompany": "Test - Eagle Eye Logistics",
+        //     // "startupCompany": "CRONUS USA, Inc.",
+        //     "breakOnError": "All",
+        //     "launchBrowser": false,
+        //     "enableLongRunningSqlStatements": true,
+        //     "enableSqlInformationDebugger": true,
+        //     // "schemaUpdateMode": "ForceSync"
+        // }
+        // ,
+        {
+            //hhttps://businesscentral.dynamics.com/4014a6b6-dced-4c4f-aa0a-25eb065665b7/Sandbox_2025_Nov
+            "name": "Sandbox_2025_Nov",
+            "request": "launch",
+            "type": "al",
+            "tenant": "4014a6b6-dced-4c4f-aa0a-25eb065665b7",
+            "environmentType": "Sandbox",
+            "environmentName": "Sandbox_2025_Nov",
+            "startupObjectId": 256,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": false,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            // "schemaUpdateMode": "ForceSync"
+        }
+    ]
+}

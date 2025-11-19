@@ -1,0 +1,27 @@
+{
+  "id": "9ac25056-0cd1-482d-adc1-cc823016a989",
+  "name": "Fleetrock Integration",
+  "description": "Provides functionality to integrate Fleetrock with Business Central.",
+  "publisher": "BryanA BC Developments Inc.",
+  "version": "26.0.0.1",
+  "runtime": "15.0",
+  "target": "Cloud",
+  "application": "26.0.0.0",
+  "platform": "26.0.0.0",
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true,
+    "applyToDevExtension": true
+  },
+  "features": [
+    "NoImplicitWith"
+  ],
+  "dependencies": [  ],
+  "idRanges": [
+    {
+      "from": 80000,
+      "to": 80149
+    }
+  ]
+}
